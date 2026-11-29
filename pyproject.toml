@@ -82,7 +82,7 @@ black = "^26.10.1"
 flake8 = "^7.3.0"
 snakeviz = "^2.2.2"
 # snakeviz only requires tornado>=2.0; require the patched HTTP implementation.
-tornado = ">=6.6"
+tornado = ">=6.6.1"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
