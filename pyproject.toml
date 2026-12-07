@@ -41,7 +41,7 @@ dependencies = [
     # Security floors for transitive HTTP and model-cache dependencies.
     "certifi>=2026.10.18",
     "urllib3>=2.8.0",
-    "filelock>=4.2.1",
+    "filelock>=4.3.0",
     # 0.10.18 pinned protobuf<5 (CVE-2026-0994 / GHSA-7gcm-g887-7qv7); 1.0.1 lifts that cap.
     # NOTE: this drops the legacy mp.solutions API (removed >=0.10.30) in favor of
     # mediapipe.tasks.python.vision.FaceDetector, see face_extractor.py.
